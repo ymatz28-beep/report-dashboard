@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09 11:41",
+  "generated_at": "2026-12-09 11:42",
   "summary": {
     "total": 20,
     "hot": 8,
@@ -56,6 +56,21 @@
       "blockers": [
         "なし"
       ],
+      "next_actions": [],
+      "automation_count": 0,
+      "automation_jobs": []
+    },
+    {
+      "name": "report-dashboard-deploy",
+      "layer": "infra",
+      "layer_label": "Infra",
+      "days_inactive": 0,
+      "last_commit": "2026-12-09",
+      "tier": "HOT",
+      "now": "",
+      "last": "",
+      "next": "",
+      "blockers": [],
       "next_actions": [],
       "automation_count": 0,
       "automation_jobs": []
@@ -137,21 +152,6 @@
         "Apple Shortcuts側の構築が未着手（iPhone操作必要）",
         "NFCタグ未購入（Amazon、約1000円）"
       ],
-      "next_actions": [],
-      "automation_count": 0,
-      "automation_jobs": []
-    },
-    {
-      "name": "report-dashboard-deploy",
-      "layer": "infra",
-      "layer_label": "Infra",
-      "days_inactive": 2,
-      "last_commit": "2026-12-07",
-      "tier": "HOT",
-      "now": "",
-      "last": "",
-      "next": "",
-      "blockers": [],
       "next_actions": [],
       "automation_count": 0,
       "automation_jobs": []
