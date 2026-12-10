@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10 13:03",
+  "generated_at": "2026-12-10 13:50",
   "summary": {
     "total": 20,
     "hot": 8,
@@ -25,6 +25,21 @@
       "automation_jobs": [
         "com.yuma.leader-digest"
       ]
+    },
+    {
+      "name": "report-dashboard-deploy",
+      "layer": "infra",
+      "layer_label": "Infra",
+      "days_inactive": 0,
+      "last_commit": "2026-12-10",
+      "tier": "HOT",
+      "now": "",
+      "last": "",
+      "next": "",
+      "blockers": [],
+      "next_actions": [],
+      "automation_count": 0,
+      "automation_jobs": []
     },
     {
       "name": "slide-creator",
@@ -71,21 +86,6 @@
       "blockers": [
         "なし"
       ],
-      "next_actions": [],
-      "automation_count": 0,
-      "automation_jobs": []
-    },
-    {
-      "name": "report-dashboard-deploy",
-      "layer": "infra",
-      "layer_label": "Infra",
-      "days_inactive": 1,
-      "last_commit": "2026-12-09",
-      "tier": "HOT",
-      "now": "",
-      "last": "",
-      "next": "",
-      "blockers": [],
       "next_actions": [],
       "automation_count": 0,
       "automation_jobs": []
