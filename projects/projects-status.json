@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16 11:30",
+  "generated_at": "2026-12-16 11:31",
   "summary": {
     "total": 20,
     "hot": 11,
@@ -39,6 +39,21 @@
       "blockers": [
         "なし"
       ],
+      "next_actions": [],
+      "automation_count": 0,
+      "automation_jobs": []
+    },
+    {
+      "name": "report-dashboard-deploy",
+      "layer": "infra",
+      "layer_label": "Infra",
+      "days_inactive": 0,
+      "last_commit": "2026-12-16",
+      "tier": "HOT",
+      "now": "",
+      "last": "",
+      "next": "",
+      "blockers": [],
       "next_actions": [],
       "automation_count": 0,
       "automation_jobs": []
@@ -161,21 +176,6 @@
         "日次メモを習慣化（毎朝/夜 _scripts/new_daily.sh で当日メモを開く）",
         "（後日・任意）セッションの決定を日次メモへ自動追記する仕掛けをStop hookで組む = Phase 2"
       ],
-      "automation_count": 0,
-      "automation_jobs": []
-    },
-    {
-      "name": "report-dashboard-deploy",
-      "layer": "infra",
-      "layer_label": "Infra",
-      "days_inactive": 2,
-      "last_commit": "2026-12-14",
-      "tier": "HOT",
-      "now": "",
-      "last": "",
-      "next": "",
-      "blockers": [],
-      "next_actions": [],
       "automation_count": 0,
       "automation_jobs": []
     },
